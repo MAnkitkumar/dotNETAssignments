@@ -1,0 +1,15 @@
+E:\dotnetassignmentfolder\Assignment-07-01-26\bin\Debug\net10.0\Assignment-07-01-26.exe
+E:\dotnetassignmentfolder\Assignment-07-01-26\bin\Debug\net10.0\Assignment-07-01-26.deps.json
+E:\dotnetassignmentfolder\Assignment-07-01-26\bin\Debug\net10.0\Assignment-07-01-26.runtimeconfig.json
+E:\dotnetassignmentfolder\Assignment-07-01-26\bin\Debug\net10.0\Assignment-07-01-26.dll
+E:\dotnetassignmentfolder\Assignment-07-01-26\bin\Debug\net10.0\Assignment-07-01-26.pdb
+E:\dotnetassignmentfolder\Assignment-07-01-26\obj\Debug\net10.0\Assignment-07-01-26.GeneratedMSBuildEditorConfig.editorconfig
+E:\dotnetassignmentfolder\Assignment-07-01-26\obj\Debug\net10.0\Assignment-07-01-26.AssemblyInfoInputs.cache
+E:\dotnetassignmentfolder\Assignment-07-01-26\obj\Debug\net10.0\Assignment-07-01-26.AssemblyInfo.cs
+E:\dotnetassignmentfolder\Assignment-07-01-26\obj\Debug\net10.0\Assignment-07-01-26.csproj.CoreCompileInputs.cache
+E:\dotnetassignmentfolder\Assignment-07-01-26\obj\Debug\net10.0\Assignment-07-01-26.sourcelink.json
+E:\dotnetassignmentfolder\Assignment-07-01-26\obj\Debug\net10.0\Assignment-07-01-26.dll
+E:\dotnetassignmentfolder\Assignment-07-01-26\obj\Debug\net10.0\refint\Assignment-07-01-26.dll
+E:\dotnetassignmentfolder\Assignment-07-01-26\obj\Debug\net10.0\Assignment-07-01-26.pdb
+E:\dotnetassignmentfolder\Assignment-07-01-26\obj\Debug\net10.0\Assignment-07-01-26.genruntimeconfig.cache
+E:\dotnetassignmentfolder\Assignment-07-01-26\obj\Debug\net10.0\ref\Assignment-07-01-26.dll
