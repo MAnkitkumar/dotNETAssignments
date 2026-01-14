@@ -1,0 +1,15 @@
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\bin\Debug\net10.0\WorkforceManagement.exe
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\bin\Debug\net10.0\WorkforceManagement.deps.json
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\bin\Debug\net10.0\WorkforceManagement.runtimeconfig.json
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\bin\Debug\net10.0\WorkforceManagement.dll
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\bin\Debug\net10.0\WorkforceManagement.pdb
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\obj\Debug\net10.0\WorkforceManagement.GeneratedMSBuildEditorConfig.editorconfig
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\obj\Debug\net10.0\WorkforceManagement.AssemblyInfoInputs.cache
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\obj\Debug\net10.0\WorkforceManagement.AssemblyInfo.cs
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\obj\Debug\net10.0\WorkforceManagement.csproj.CoreCompileInputs.cache
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\obj\Debug\net10.0\WorkforceManagement.sourcelink.json
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\obj\Debug\net10.0\WorkforceManagement.dll
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\obj\Debug\net10.0\refint\WorkforceManagement.dll
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\obj\Debug\net10.0\WorkforceManagement.pdb
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\obj\Debug\net10.0\WorkforceManagement.genruntimeconfig.cache
+E:\csharp\.NET_Tutorial\Assigenment_14-01-26\WorkforceManagement\obj\Debug\net10.0\ref\WorkforceManagement.dll
